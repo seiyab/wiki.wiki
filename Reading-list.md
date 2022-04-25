@@ -1,0 +1,1 @@
+- An accelerated proximal gradient method for multiobjective optimization https://arxiv.org/abs/2202.10994
