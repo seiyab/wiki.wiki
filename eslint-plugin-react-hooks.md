@@ -3,5 +3,8 @@
 yarn test ./packages/eslint-plugin-react-hooks
 # package dir
 npm version prerelease --preid alpha
+# root
+yarn bild
+# build/node_modules/eslint-plugin-react-hooks
 npm publish --access public
 ```
