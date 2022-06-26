@@ -23,3 +23,7 @@
 - 第10章 ISP: インターフェイス分離の原則
   - 「再コンパイルや再デプロイを強制されるので明らかに有害」
     - 再コンパイルや再デプロイは「明らかに有害」というほど高価ではなくなったのではないか
+
+## Related articles
+- [「悪い方が良い」原則と僕の体験談 ](https://note.com/ruiu/n/n9948f0cc3ed3)
+- [デザインの「悪い方がよい」原則 ](http://chasen.org/~daiti-m/text/worse-is-better-ja.html)
