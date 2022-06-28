@@ -2,6 +2,9 @@
 ## Book
 [Clean Architecture 達人に学ぶソフトウェアの構造と設計](https://www.amazon.co.jp/dp/4048930656)
 
+## Notation
+- 鉤括弧「」は書籍から引用した文や語彙
+
 ## Notes
 ### 第II部 構成要素から始めよ
 - 第5章 オブジェクト指向プログラミング
