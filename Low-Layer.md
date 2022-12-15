@@ -8,3 +8,6 @@
     - extend length range to 3..(some fixed range)
     - extend distance range to 1..=32768
     - extend length range to 3..=258
+    - encode alphabet using predefined huffman table
+    - encode huffman table
+    - optimize huffman table
