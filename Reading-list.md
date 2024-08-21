@@ -9,4 +9,11 @@
         - 他の生成モデルとの組み合わせ
         - 応用の調査
             - コンピュータビジョン
+            - 自然言語処理
+            - 時系列モデリング
+            - 学際的な応用
+    - 主要なDiffusion modelの形式
+        - denoising diffusion probabilistic models (DDPMs)
+        - score-based generative models (SGMs)
+        - stochastic differential equations (Score SDEs)
 
