@@ -14,6 +14,8 @@
             - 学際的な応用
     - 主要なDiffusion modelの形式
         - denoising diffusion probabilistic models (DDPMs)
+            - 事前分布（独立正規分布などの簡単な分布）からサンプル
+            - マルコフ連鎖の逆方向の回帰を繰り返す
         - score-based generative models (SGMs)
         - stochastic differential equations (Score SDEs)
 
