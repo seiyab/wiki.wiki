@@ -16,6 +16,8 @@
         - denoising diffusion probabilistic models (DDPMs)
             - 事前分布（独立正規分布などの簡単な分布）からサンプル
             - マルコフ連鎖の逆方向の回帰を繰り返す
+            - ガイドをモデルとのKLダイバージェンス最小化（VLB最大化）で学習する
+                - VLBはモデルとガイドの置き方が変文ベイズと逆になっている(?)ので注意
         - score-based generative models (SGMs)
         - stochastic differential equations (Score SDEs)
 
